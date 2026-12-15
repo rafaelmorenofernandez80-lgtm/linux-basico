@@ -7,7 +7,9 @@
 | Nº | Tema | Archivo |
 |---:|---|---|
 | 1 | Introducción a Linux | [Abrir apuntes](./1.md) |
-| 2 | Resumen de comandos básicos de Linux | [Abrir apuntes](./2.md) |
+| 2 | Guía de comandos de IMSOP | [Abrir apuntes](./2.md) |
+| 3 | Práctica U00: administración básica de Linux | [Abrir práctica](./3.md) |
+| 5 | Bibliografía y fuentes de consulta | [Abrir apuntes](./5.md) |
 
 ---
 
@@ -17,6 +19,14 @@
 
 Historia, características, distribuciones, Debian y entornos gráficos.
 
-### 2. Resumen de comandos básicos de Linux
+### 2. Guía de comandos de IMSOP
 
-Entorno GNOME, Bash, usuarios, comandos, ayuda, nano, alias y apagado del sistema.
+Referencia rápida de comandos de sistema, red, usuarios, archivos, filtros, compresión, permisos, paquetes y descarga.
+
+### 3. Práctica U00: administración básica de Linux
+
+Práctica de instalación y administración de Debian: acceso SSH, características del sistema, red, Bash, permisos, scripts, filtros, Apache, despliegue web y repositorios externos.
+
+### 5. Bibliografía y fuentes de consulta
+
+Fuentes principales y recursos oficiales recomendados para ampliar y comprobar la información de los apuntes.
